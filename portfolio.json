@@ -39,11 +39,11 @@
     },
     {
       "group": "Business analysis",
-      "items": ["Requirements gathering", "User stories", "User acceptance testing (UAT)", "Process mapping", "Systems design", "Stakeholder management", "Data validation and reconciliation", "Cost analysis"]
+      "items": ["Requirements gathering", "User stories", "User acceptance testing (UAT)", "Process mapping", "Systems design", "Stakeholder management", "Data validation and reconciliation", "Cost analysis", "ROI analysis"]
     },
     {
       "group": "Digital marketing",
-      "items": ["Google Ads", "Local Services Ads (LSA)", "Paid search (PPC)", "Paid marketing", "SEO", "Client account management", "Google Analytics 4 (GA4)", "Google Tag Manager", "A/B testing", "ROI analysis"]
+      "items": ["Google Ads", "Local Services Ads (LSA)", "Google Ad Manager", "AdMob", "Paid search (PPC)", "Paid marketing", "SEO", "Client account management", "Google Analytics 4 (GA4)", "Google Tag Manager", "A/B testing"]
     }
   ]
 }
