@@ -1,0 +1,49 @@
+{
+  "resume": {
+    "path": "2026-12-16/Mahmoud_Alnasra_CV_2026-12-16.pdf"
+  },
+  "projects": [
+    {
+      "title": "Dealership cost, SEO, and paid search analysis",
+      "kind": "Independent project",
+      "summary": "For a used-car dealership, I audited the monthly software statement (27 line items) and showed that credit pulls and the compliance letters they trigger made up 65% of the bill, then modeled a plan to cut pull volume by about 32%. I also ran an SEO and paid search audit of the website (21 findings), set up GA4 and Google Tag Manager conversion tracking, and planned a Looker Studio KPI dashboard.",
+      "tags": ["Cost analysis", "SEO", "Paid search", "GA4", "Google Tag Manager", "Looker Studio"]
+    },
+    {
+      "title": "Velocity CRM",
+      "kind": "Independent project",
+      "summary": "A CRM I designed and built for a vehicle reconditioning and collision repair business, from requirements and process mapping to a PostgreSQL data model and daily operational reports. The reports cover profit and loss per vehicle and per period and the days spent in each repair stage, and the system integrates with QuickBooks Online for accounting.",
+      "tags": ["Requirements", "Process mapping", "PostgreSQL", "Operational reporting", "QuickBooks Online"]
+    },
+    {
+      "title": "High End Payroll",
+      "kind": "Independent project",
+      "summary": "A Python payroll application for a small business. It calculates tiered commissions per pay cycle, imports Excel data, and syncs between devices through SQLite and Supabase. I also added expense reports and profit-and-loss dashboards for the owner.",
+      "tags": ["Python", "SQLite", "Supabase", "Excel", "P&L dashboards"]
+    },
+    {
+      "title": "GA4 tools for website traffic prediction",
+      "kind": "Master's thesis, Silesian University of Technology",
+      "summary": "I connected GA4 to BigQuery to analyze traffic and engagement data from live marketing and pharmacy sites, then compared Python machine learning models (neural networks, decision trees, SVM, KNN, random forest) with BigQuery ML for engagement prediction. The neural network classifiers reached about 95% validation accuracy.",
+      "tags": ["GA4", "BigQuery", "BigQuery ML", "Python", "Machine learning"]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Data analysis and BI",
+      "items": ["SQL", "Power BI", "Power Query", "Advanced Excel", "Tableau", "Looker Studio", "Google Sheets", "Python (Pandas)", "KPI dashboards", "Data visualization", "Ad hoc reporting"]
+    },
+    {
+      "group": "Data platforms and automation",
+      "items": ["Snowflake", "BigQuery", "BigQuery ML", "PostgreSQL", "Supabase", "Salesforce CRM", "Google Cloud Platform", "Git", "Data modeling", "ETL workflows", "Google Apps Script"]
+    },
+    {
+      "group": "Business analysis",
+      "items": ["Requirements gathering", "User stories", "User acceptance testing (UAT)", "Process mapping", "Systems design", "Stakeholder management", "Data validation and reconciliation", "Cost analysis"]
+    },
+    {
+      "group": "Digital marketing",
+      "items": ["Google Ads", "Local Services Ads (LSA)", "Paid search (PPC)", "Paid marketing", "SEO", "Client account management", "Google Analytics 4 (GA4)", "Google Tag Manager", "A/B testing", "ROI analysis"]
+    }
+  ]
+}
